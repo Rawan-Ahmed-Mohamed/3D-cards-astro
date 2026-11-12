@@ -36,7 +36,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(1.5px 1.5px at 20px 30px, #ffffff, rgba(0, 0, 0, 0)), radial-gradient(1.5px 1.5px at 150px 180px, #ffffff, rgba(0, 0, 0, 0)), radial-gradient(2px 2px at 280px 80px, #00f0ff, rgba(0, 0, 0, 0));
+  background: radial-gradient(1.5px 1.5px at 20px 30px, #ffffff, rgba(0, 0, 0, 0)), radial-gradient(1.5px 1.5px at 150px 180px, #ffffff, rgba(0, 0, 0, 0)), radial-gradient(2px 2px at 280px 80px, #ff4fa3, rgba(0, 0, 0, 0));
   background-repeat: repeat;
   background-size: 300px 300px;
   opacity: 0.3;
@@ -50,7 +50,7 @@ body {
 .main-header h1 {
   font-family: "Orbitron", sans-serif;
   font-size: clamp(2rem, 4vw, 2.8rem);
-  background: linear-gradient(135deg, #f0f4f8, #00f0ff);
+  background: linear-gradient(135deg, #f0f4f8, #ff4fa3);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -95,11 +95,11 @@ body {
 .card-back {
   background: rgba(12, 16, 28, 0.95);
   transform: rotateY(180deg);
-  border-color: rgba(0, 240, 255, 0.3);
+  border-color: rgba(255, 79, 163, 0.3);
 }
 .card-back h3 {
   font-family: "Orbitron", sans-serif;
-  color: #00f0ff;
+  color: #ff4fa3;
   font-size: 1.1rem;
 }
 .card-back .description {
@@ -112,19 +112,19 @@ body {
   position: absolute;
   top: 15px;
   right: 15px;
-  background: rgba(0, 240, 255, 0.15);
-  color: #00f0ff;
+  background: rgba(255, 79, 163, 0.15);
+  color: #ff4fa3;
   font-size: 0.65rem;
   font-weight: 600;
   padding: 4px 10px;
   border-radius: 12px;
   text-transform: uppercase;
-  border: 1px solid rgba(0, 240, 255, 0.3);
+  border: 1px solid rgba(255, 79, 163, 0.3);
 }
 .badge--giant {
-  background: rgba(255, 183, 3, 0.15);
-  color: #ffb703;
-  border-color: rgba(255, 183, 3, 0.3);
+  background: rgba(255, 145, 200, 0.15);
+  color: #ff91c8;
+  border-color: rgba(255, 145, 200, 0.3);
 }
 
 .planet-preview {
@@ -172,7 +172,7 @@ h2 {
 }
 .quick-stats .stat .stat-value {
   font-weight: 600;
-  color: #00f0ff;
+  color: #ff4fa3;
   font-size: 0.85rem;
 }
 .quick-stats .stat .stat-label {
@@ -188,7 +188,7 @@ h2 {
   margin-bottom: 8px;
 }
 .specs .spec-row .spec-data {
-  color: #00f0ff;
+  color: #ff4fa3;
   font-weight: 600;
 }
 
@@ -214,7 +214,7 @@ h2 {
   color: #8e9aaf;
 }
 .price-tag strong {
-  color: #ffb703;
+  color: #ff91c8;
   font-size: 0.85rem;
 }
 .btn {
@@ -232,11 +232,11 @@ h2 {
 }
 .btn--flip {
   background: transparent;
-  border: 1px solid #00f0ff;
-  color: #00f0ff;
+  border: 1px solid #ff4fa3;
+  color: #ff4fa3;
 }
 .btn--flip:hover {
-  background: rgba(0, 240, 255, 0.15);
+  background: rgba(255, 79, 163, 0.15);
 }
 .btn--return {
   background: transparent;
